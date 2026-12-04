@@ -5,11 +5,12 @@ html:has(.rg-page),body:has(.rg-page){overflow-x:clip}body:has(.rg-page) #ns-sec
 
 /* ===== Ajustes responsivos e de peso (auditoria 04/12/2026) ===== */
 /* 1. Fundos dos heros em tamanho web (antes: arquivo original source.jpg) */
-.rg-bg-paisagismo-jardim{background-image:url("https://dcdn-us.mitiendanube.com/stores/008/408/945/media/1e3ea892-paisagismo-jardim/original/1400.jpg")}
+/* Fotos de banco de imagens trocadas por "TESTE" em 04/12/2026, a pedido do Rinelli. Para usar a foto real, troque o url abaixo pelo link da foto enviada na Nuvemshop. */
+.rg-bg-paisagismo-jardim{background-image:url("teste/paisagismo-jardim.jpg")}
 .rg-bg-cafe-estufa{background-image:url("https://dcdn-us.mitiendanube.com/stores/008/408/945/media/54eeed66-image/original/1024.jpg")}
 .rg-bg-hero-horto{background-image:url("https://dcdn-us.mitiendanube.com/stores/008/408/945/media/c558de57-hero-horto/original/1400.jpg")}
 @media (max-width:767px){
-.rg-bg-paisagismo-jardim{background-image:url("https://dcdn-us.mitiendanube.com/stores/008/408/945/media/1e3ea892-paisagismo-jardim/original/1024.jpg")}
+.rg-bg-paisagismo-jardim{background-image:url("teste/paisagismo-jardim.jpg")}
 .rg-bg-hero-horto{background-image:url("https://dcdn-us.mitiendanube.com/stores/008/408/945/media/c558de57-hero-horto/original/1024.jpg")}
 }
 /* 2. Celular: grades de 4 cartões em 1 coluna (o carrossel de pratos do café continua) */
