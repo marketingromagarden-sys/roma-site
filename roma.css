@@ -2,3 +2,40 @@ html:has(.rg-page),body:has(.rg-page){overflow-x:clip}body:has(.rg-page) #ns-sec
 
 .rg-anc{display:block;width:100%;height:0;scroll-margin-top:140px}.rg-pg-c a{color:#F4EFE9!important;text-decoration:none!important;display:block}.rg-pg-c a strong{color:#9FD3CD}.rg-pg-c a:hover{color:#9FD3CD!important}.rg-pg-f a{color:inherit!important;text-decoration:none!important}.rg-pg-f a:hover{color:#06786F!important}.rg-info a{color:#06786F;font-weight:600}@media (max-width:767px){.rg-bg-cafe-estufa{min-height:520px}.rg-hero-box{padding-bottom:90px}}
 @media (max-width:767px){.rg-pg{flex-basis:92%!important;padding:20px 16px 14px!important}.rg-pg .rg-mi{padding:5px 0!important}.rg-mi-n{font-size:12.5px!important;line-height:1.35!important}.rg-mi-n strong{font-size:13.5px!important}.rg-mi-p{font-size:12.5px!important}}
+
+/* ===== Ajustes responsivos e de peso (auditoria 04/12/2026) ===== */
+/* 1. Fundos dos heros em tamanho web (antes: arquivo original source.jpg) */
+.rg-bg-paisagismo-jardim{background-image:url("https://dcdn-us.mitiendanube.com/stores/008/408/945/media/1e3ea892-paisagismo-jardim/original/1400.jpg")}
+.rg-bg-cafe-estufa{background-image:url("https://dcdn-us.mitiendanube.com/stores/008/408/945/media/54eeed66-image/original/1024.jpg")}
+.rg-bg-hero-horto{background-image:url("https://dcdn-us.mitiendanube.com/stores/008/408/945/media/c558de57-hero-horto/original/1400.jpg")}
+@media (max-width:767px){
+.rg-bg-paisagismo-jardim{background-image:url("https://dcdn-us.mitiendanube.com/stores/008/408/945/media/1e3ea892-paisagismo-jardim/original/1024.jpg")}
+.rg-bg-hero-horto{background-image:url("https://dcdn-us.mitiendanube.com/stores/008/408/945/media/c558de57-hero-horto/original/1024.jpg")}
+}
+/* 2. Celular: grades de 4 cartões em 1 coluna (o carrossel de pratos do café continua) */
+@media (max-width:767px){.rg-g4:not(.rg-swipe){grid-template-columns:1fr;gap:16px}}
+/* 3. Tablet: grade de 3 cartões sem espaço vazio */
+@media (min-width:768px) and (max-width:991px){
+.rg-g3{grid-template-columns:repeat(3,1fr);gap:16px}
+.rg-g3 .rg-card{padding:24px 20px}
+.rg-g3 .rg-photo-card{padding:0}
+.rg-g3 .rg-photo-card .rg-card-body{padding:18px 18px 22px}
+}
+/* 4. Celular: barra de avisos do topo desliza sozinha em vez de aparecer cortada */
+@keyframes rg-adbar{0%,12%{transform:translateX(0)}88%,100%{transform:translateX(calc(-100% + 100vw))}}
+@media (max-width:767px){
+.navigation-bar-list.js-navigation-bar-list{overflow:hidden}
+.navigation-bar-list .navigation-bar-group{width:max-content!important;animation:rg-adbar 14s ease-in-out infinite alternate}
+.navigation-bar-inner .nav-desktop-list-arrow{display:none!important}
+}
+@media (max-width:767px) and (prefers-reduced-motion:reduce){
+.navigation-bar-list .navigation-bar-group{animation:none}
+.navigation-bar-list.js-navigation-bar-list{overflow-x:auto}
+}
+/* 5. Tablet: cartões de categoria em 2 colunas, com títulos inteiros */
+@media (min-width:768px) and (max-width:991px){
+#ns-section-banners_grid_3_vertical .flex-grid{flex-wrap:wrap}
+#ns-section-banners_grid_3_vertical .banner-item{flex:0 0 calc(50% - 8px)!important;max-width:calc(50% - 8px)!important}
+}
+/* 6. Tablet: formulário de contato sem rolagem lateral */
+@media (max-width:991px){#ns-section-contact_form .d-grid.grid-md-2{grid-template-columns:1fr}}
