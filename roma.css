@@ -40,8 +40,8 @@ html:has(.rg-page),body:has(.rg-page){overflow-x:clip}body:has(.rg-page) #ns-sec
 }
 /* 6. Tablet: formulário de contato sem rolagem lateral */
 @media (max-width:991px){#ns-section-contact_form .d-grid.grid-md-2{grid-template-columns:1fr}}
-/* 7. WhatsApp: cliente escolhe a loja (Centro ou Praia do Siqueira).
-   Usa a seção "Personalizada" do rodapé, com 2 botões. Some o botão padrão só quando a seção existe. */
+/* 7. WhatsApp: cliente escolhe Loja Centro, Loja Praia do Siqueira ou Roma Café.
+   Usa a seção "Personalizada" do rodapé: 3 botões de contato + "WhatsApp" (abre) e "Fechar" no celular. Some o botão padrão só quando a seção existe. */
 body:has(#ns-section-custom_1796414851308) .btn-whatsapp{display:none!important}
 #ns-section-custom_1796414851308{position:fixed;right:16px;bottom:16px;z-index:1040;margin:0!important;padding:0!important;background:none!important;width:auto}
 #ns-section-custom_1796414851308 .section-custom,#ns-section-custom_1796414851308 .container{padding:0!important;margin:0!important;width:auto;max-width:none;background:none}
@@ -51,10 +51,19 @@ body:has(#ns-section-custom_1796414851308) .btn-whatsapp{display:none!important}
 #ns-section-custom_1796414851308 .heading-block::before{content:"";width:18px;height:18px;flex:0 0 18px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%2325D366' d='M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.1-4.7-4.1-4.9-4.3-.1-.2-1.2-1.6-1.2-3s.7-2.2 1-2.5c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.7-.1 1.2z'/%3E%3C/svg%3E") center/contain no-repeat}
 #ns-section-custom_1796414851308 .btn{display:block;width:100%;text-align:center;background:#25D366!important;border-color:#25D366!important;color:#fff!important;border-radius:999px!important;font-size:13px!important;font-weight:700;padding:9px 16px!important;line-height:1.2;text-transform:none;letter-spacing:0;white-space:nowrap}
 #ns-section-custom_1796414851308 .btn:hover,#ns-section-custom_1796414851308 .btn:focus-visible{background:#1EBE5A!important;border-color:#1EBE5A!important}
+/* Botões de controle (abrir e fechar) só existem no celular */
+#ns-section-custom_1796414851308 a[href^="#ns-section"],#ns-section-custom_1796414851308 a[href="#fechar-whatsapp"]{display:none!important}
 @media (max-width:767px){
-#ns-section-custom_1796414851308{right:10px;bottom:12px}
-#ns-section-custom_1796414851308 .custom-section-content{padding:0;gap:6px;background:none;box-shadow:none;border-radius:0}
-#ns-section-custom_1796414851308 .group-block{display:none!important}
-#ns-section-custom_1796414851308 .btn{display:flex;align-items:center;justify-content:flex-start;gap:6px;font-size:12px!important;padding:8px 14px 8px 10px!important;box-shadow:0 4px 14px rgba(0,0,0,.25)}
-#ns-section-custom_1796414851308 .btn::before{content:"";width:16px;height:16px;flex:0 0 16px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23fff' d='M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.1-4.7-4.1-4.9-4.3-.1-.2-1.2-1.6-1.2-3s.7-2.2 1-2.5c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.7-.1 1.2z'/%3E%3C/svg%3E") center/contain no-repeat}
+/* Celular: um botão redondo do WhatsApp. Ao tocar, abre o cartão com Loja Centro, Loja Praia do Siqueira e Roma Café (sem JavaScript, via :target). */
+#ns-section-custom_1796414851308{right:14px;bottom:14px}
+#ns-section-custom_1796414851308 .custom-section-content{padding:0;gap:8px;background:none;box-shadow:none;border-radius:0}
+#ns-section-custom_1796414851308 .group-block,#ns-section-custom_1796414851308 .btn:not([href^="#"]){display:none!important}
+#ns-section-custom_1796414851308 a[href^="#ns-section"]{display:flex!important;width:56px;height:56px;padding:0!important;border-radius:50%!important;align-items:center;justify-content:center;font-size:0!important;color:transparent!important;box-shadow:0 6px 18px rgba(0,0,0,.28);margin-left:auto}
+#ns-section-custom_1796414851308 a[href^="#ns-section"]::before{content:"";width:30px;height:30px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23fff' d='M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.1-4.7-4.1-4.9-4.3-.1-.2-1.2-1.6-1.2-3s.7-2.2 1-2.5c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.7-.1 1.2z'/%3E%3C/svg%3E") center/contain no-repeat}
+#ns-section-custom_1796414851308:target .custom-section-content{padding:12px;background:#fff;border-radius:16px;box-shadow:0 8px 28px rgba(43,31,40,.25);min-width:230px}
+#ns-section-custom_1796414851308:target .group-block{display:flex!important}
+#ns-section-custom_1796414851308:target .btn:not([href^="#"]){display:flex!important;align-items:center;justify-content:center;gap:6px;font-size:14px!important;padding:11px 16px!important}
+#ns-section-custom_1796414851308:target .btn:not([href^="#"])::before{content:"";width:18px;height:18px;flex:0 0 18px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23fff' d='M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.1-4.7-4.1-4.9-4.3-.1-.2-1.2-1.6-1.2-3s.7-2.2 1-2.5c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.7-.1 1.2z'/%3E%3C/svg%3E") center/contain no-repeat}
+#ns-section-custom_1796414851308:target a[href^="#ns-section"]{display:none!important}
+#ns-section-custom_1796414851308:target a[href="#fechar-whatsapp"]{display:block!important;background:none!important;border:0!important;color:#6b5a66!important;font-size:13px!important;font-weight:600;padding:4px!important;text-decoration:underline;box-shadow:none}
 }
