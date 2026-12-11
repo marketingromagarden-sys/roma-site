@@ -86,3 +86,13 @@ body:has(#ns-section-contact_form) #ns-section-custom_1796414851308{display:none
 /* 11. Sobre: topo com a fachada da Loja Centro (11/12/2026) */
 .rg-bg-hero-horto{background-image:url("reais/tratadas/H-fachada-centro-gpt-corrigida-1672x941.jpg");background-size:135% auto;background-position:12% 40%}
 @media (max-width:767px){.rg-bg-hero-horto{background-size:cover;background-position:50% 50%}}
+/* 12. Cards: botões alinhados na base; card sem foto (Paisagismo) com fundo de marca (11/12/2026) */
+.rg-grid>.rg-card{display:flex;flex-direction:column}
+.rg-grid>.rg-card>.rg-card-body{display:flex;flex-direction:column;flex:1}
+.rg-grid>.rg-card>.rg-card-body>p:last-child:has(.rg-btn),.rg-grid>.rg-card>p:last-child:has(.rg-btn){margin-top:auto;padding-top:16px}
+.rg-grid>.rg-photo-card:not(:has(img)){background:#F4EFE9;position:relative}
+.rg-grid>.rg-photo-card:not(:has(img))::before{content:"";position:absolute;right:-40px;top:-30px;width:260px;height:240px;background:url("https://dcdn-us.mitiendanube.com/stores/008/408/945/media/4ccee068-louros-creme/source.png") no-repeat center/contain;filter:brightness(.55) sepia(.3);opacity:.12;pointer-events:none}
+.rg-grid>.rg-photo-card:not(:has(img))>.rg-card-body{justify-content:center;position:relative;z-index:1;padding:36px 30px}
+.rg-grid>.rg-photo-card:not(:has(img))>.rg-card-body>p:last-child:has(.rg-btn){margin-top:0}
+.rg-grid>.rg-photo-card:not(:has(img)) h3{font-size:26px}
+.rg-grid>.rg-card>.rg-card-body>.rg-btn:last-child{align-self:flex-start;margin-top:auto}
