@@ -67,3 +67,13 @@ body:has(#ns-section-custom_1796414851308) .btn-whatsapp{display:none!important}
 #ns-section-custom_1796414851308:target a[href^="#ns-section"]{display:none!important}
 #ns-section-custom_1796414851308:target a[href="#fechar-whatsapp"]{display:block!important;background:none!important;border:0!important;color:#6b5a66!important;font-size:13px!important;font-weight:600;padding:4px!important;text-decoration:underline;box-shadow:none}
 }
+/* 8. Contato: lojas em blocos separados (texto em Informação de contato), ícones alinhados, WhatsApp formatado, sem itens repetidos (11/12/2026) */
+#ns-section-contact_form .contact-intro{white-space:pre-line;font-size:15px;line-height:1.65;margin-bottom:28px}
+#ns-section-contact_form .contact-info-item{display:flex;align-items:center}
+#ns-section-contact_form .contact-info-item a{display:flex;align-items:center;min-width:0;overflow-wrap:break-word;line-height:1.3}
+#ns-section-contact_form .contact-info-item svg{flex-shrink:0}
+#ns-section-contact_form .contact-info-item a[href*="wa.me"]{font-size:0}
+#ns-section-contact_form .contact-info-item a[href*="wa.me"]::after{content:"WhatsApp (22) 99209-1892";font-size:15px}
+#ns-section-contact_form .contact-info-item:has(a[href^="tel:"]),#ns-section-contact_form .contact-info-item:not(:has(a)){display:none!important}
+#ns-section-contact_form .contact-form-container::after{content:"Para pedidos urgentes, chame a gente no WhatsApp."}
+@media (max-width:767px){#ns-section-contact_form .contact-intro{font-size:14px}#ns-section-contact_form .contact-info-item{padding:12px}#ns-section-contact_form .contact-info-item a{font-size:13px}#ns-section-contact_form .contact-info-item a[href*="wa.me"]::after{font-size:13px}#ns-section-contact_form .contact-info-item svg{margin-right:10px}}
