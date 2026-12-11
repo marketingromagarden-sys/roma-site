@@ -73,7 +73,7 @@ body:has(#ns-section-custom_1796414851308) .btn-whatsapp{display:none!important}
 #ns-section-contact_form .contact-info-item a{display:flex;align-items:center;min-width:0;overflow-wrap:break-word;line-height:1.3}
 #ns-section-contact_form .contact-info-item svg{flex-shrink:0}
 #ns-section-contact_form .contact-info-item a[href*="wa.me"]{font-size:0}
-#ns-section-contact_form .contact-info-item a[href*="wa.me"]::after{content:"WhatsApp (22) 99209-1892";font-size:15px}
+#ns-section-contact_form .contact-info-item a[href*="wa.me"]::after{content:"WhatsApp Loja Centro";font-size:15px}
 #ns-section-contact_form .contact-info-item:has(a[href^="tel:"]),#ns-section-contact_form .contact-info-item:not(:has(a)){display:none!important}
 #ns-section-contact_form .contact-form-container::after{content:"Para pedidos urgentes, chame a gente no WhatsApp."}
 @media (max-width:767px){#ns-section-contact_form .contact-intro{font-size:14px}#ns-section-contact_form .contact-info-item{padding:12px}#ns-section-contact_form .contact-info-item a{font-size:13px}#ns-section-contact_form .contact-info-item a[href*="wa.me"]::after{font-size:13px}#ns-section-contact_form .contact-info-item svg{margin-right:10px}}
