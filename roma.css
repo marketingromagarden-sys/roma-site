@@ -53,8 +53,8 @@ body:has(#ns-section-custom_1796414851308) .btn-whatsapp{display:none!important}
 #ns-section-custom_1796414851308 .btn:hover,#ns-section-custom_1796414851308 .btn:focus-visible{background:#1EBE5A!important;border-color:#1EBE5A!important}
 /* Botões de controle (abrir e fechar) só existem no celular */
 #ns-section-custom_1796414851308 a[href^="#ns-section"],#ns-section-custom_1796414851308 a[href="#fechar-whatsapp"]{display:none!important}
-@media (max-width:767px){
-/* Celular: um botão redondo do WhatsApp. Ao tocar, abre o cartão com Loja Centro, Loja Praia do Siqueira e Roma Café (sem JavaScript, via :target). */
+@media all{
+/* Celular e computador (desde 11/12/2026): um botão redondo do WhatsApp. Ao tocar, abre o cartão com Loja Centro, Loja Praia do Siqueira e Roma Café (sem JavaScript, via :target). */
 #ns-section-custom_1796414851308{right:14px;bottom:14px}
 #ns-section-custom_1796414851308 .custom-section-content{padding:0;gap:8px;background:none;box-shadow:none;border-radius:0}
 #ns-section-custom_1796414851308 .group-block,#ns-section-custom_1796414851308 .btn:not([href^="#"]){display:none!important}
@@ -78,3 +78,6 @@ body:has(#ns-section-custom_1796414851308) .btn-whatsapp{display:none!important}
 #ns-section-contact_form .contact-form-container::after{content:"Para pedidos urgentes, chame a gente no WhatsApp."}
 @media (max-width:767px){#ns-section-contact_form .contact-intro{font-size:14px}#ns-section-contact_form .contact-info-item{padding:12px}#ns-section-contact_form .contact-info-item a{font-size:13px}#ns-section-contact_form .contact-info-item a[href*="wa.me"]::after{font-size:13px}#ns-section-contact_form .contact-info-item svg{margin-right:10px}}
 @media (min-width:768px){body:has(#ns-section-contact_form) .section-custom-container:not(#ns-section-custom_1796414851308) .group-block{flex:0 0 auto!important;width:auto!important;max-width:none!important;margin-right:24px}body:has(#ns-section-contact_form) .section-custom-container:not(#ns-section-custom_1796414851308) .heading-block{white-space:nowrap}}
+/* 9. Menos repetição (11/12/2026): no Contato, sem a caixa flutuante (a página já tem a faixa com os 3 botões) e sem o card de WhatsApp da lista */
+body:has(#ns-section-contact_form) #ns-section-custom_1796414851308{display:none!important}
+#ns-section-contact_form .contact-info-item:has(a[href*="wa.me"]){display:none!important}
