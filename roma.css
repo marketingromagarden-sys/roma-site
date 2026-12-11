@@ -81,3 +81,5 @@ body:has(#ns-section-custom_1796414851308) .btn-whatsapp{display:none!important}
 /* 9. Menos repetição (11/12/2026): no Contato, sem a caixa flutuante (a página já tem a faixa com os 3 botões) e sem o card de WhatsApp da lista */
 body:has(#ns-section-contact_form) #ns-section-custom_1796414851308{display:none!important}
 #ns-section-contact_form .contact-info-item:has(a[href*="wa.me"]){display:none!important}
+/* 10. Contato: bloco "Nossas lojas" do mesmo tamanho do formulário (11/12/2026) */
+@media (min-width:768px){#ns-section-contact_form .d-grid.grid-md-2{column-gap:16px;align-items:stretch;margin-bottom:48px}#ns-section-contact_form .d-grid.grid-md-2>.contact-info-container,#ns-section-contact_form .d-grid.grid-md-2>.contact-form-container{align-self:stretch!important;margin:0!important}}
